@@ -17,10 +17,14 @@ Show current image:
 
 `# imagehistory`
 
-List disk storage details
+List physical disk storage details
 
 `# lssci -v`
 
-Physical disk are controlled by LSI MegaRaid
+Physical disk are controlled by LSI MegaRaid, to get more information:
 
 `# /opt/MegaRAID/MedgaCli/MegaCli64 -ShowSummary -aALL`
+
+CELLCLI
+
+ CellCLI> list physicaldisk where disktype=HardDisk attributes name,phyicalSize
