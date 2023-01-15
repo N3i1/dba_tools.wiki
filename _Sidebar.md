@@ -1,4 +1,4 @@
-Oracle Exadata
+
 
 Oracle OEM
 
