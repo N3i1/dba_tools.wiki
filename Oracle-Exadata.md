@@ -27,4 +27,4 @@ Physical disk are controlled by LSI MegaRaid, to get more information:
 
 CELLCLI
 
- CellCLI> list physicaldisk where disktype=HardDisk attributes name,phyicalSize
+ `CellCLI> list physicaldisk where disktype=HardDisk attributes name,phyicalSize`
