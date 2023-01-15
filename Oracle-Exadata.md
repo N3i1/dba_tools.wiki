@@ -14,6 +14,7 @@ Please note:
 Show current image:
 
 `# imageinfo`
+
 `# imagehistory`
 
 List disk storage details
