@@ -1,6 +1,6 @@
 Oracle Exadata
 
-Storage Cells
+[Storage Cells](https://github.com/N3i1/dba_tools/wiki/Cell-Servers)
 
 
 Administer all storage cells via DCLI 
