@@ -19,6 +19,8 @@ Oracle Exadata
 At any given point in time, only four multidevice (MD) mount points can be mounted on the cell.
 
 Approximately 29GB of space per disk is used for this purpose.
+
+
 Administer all storage cells via DCLI 
 
 `dcli -g ./cell_group -l os_username -e list cell`
