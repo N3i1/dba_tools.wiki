@@ -12,12 +12,14 @@ Users:
  celladmin
  root
 
-Starting, Stopping or Restarting CELLSRV
+Starting, Stopping or Restarting CELLSRV, MS
 
-`CellCLI> alter cell startup services cellsrv`
-`CellCLI> alter cell shutdown services cellsrv [FORCE]`
-`CellCLI> alter cell restart services cellsrv`
+`CellCLI> alter cell startup services cellsrv || ms`
+
+`CellCLI> alter cell shutdown services cellsrv || ms [FORCE]`
+
+`CellCLI> alter cell restart services cellsrv || ms`
 
 Print current status of CELLSRV
 
-`CellCLI> list cell attributes cellsrvStatus detail`
+`CellCLI> list cell attributes cellsrvStatus || msStatus detail`
