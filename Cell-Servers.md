@@ -38,18 +38,4 @@ V$CELL_THREAD_HISTORY
 
 V$CELL_REQUEST_TOTALS`
 
-`/` is the root file system.
 
-`/opt/oracle` is where the Exadata software is installed.
-
-`/var/log/oracle` is where the cells’ OS and crash logs are stored.
-
-The `/dev/md5` and `/dev/md6` are the system partitions, active and mirror copy.
-
-The `/dev/md7` and `/dev/md8` are the Exadata software installation, active and mirror copy.
-
-The `/dev/md11` is mapped with `/var/log/oracle`.
-
-At any given point in time, only four multidevice (MD) mount points can be mounted on the cell.
-
-Approximately 29GB of space per disk is used for this purpose.
