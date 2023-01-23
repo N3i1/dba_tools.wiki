@@ -27,3 +27,14 @@ Note: `systemctl status celld`
 ### Print current status of CELLSRV
 
 `CellCLI> list cell attributes cellsrvStatus || msStatus || rsStatus detail`
+
+### v$ views
+
+`V$CELL
+
+V$CELL_STATE
+
+V$CELL_THREAD_HISTORY
+
+V$CELL_REQUEST_TOTALS
+`
