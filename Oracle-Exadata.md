@@ -1,5 +1,8 @@
 Oracle Exadata
 
+Storage Cells
+
+
 Administer all storage cells via DCLI 
 
 `dcli -g ./cell_group -l os_username -e list cell`
