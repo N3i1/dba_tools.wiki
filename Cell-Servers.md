@@ -12,7 +12,11 @@ Users:
  celladmin
  root
 
-Starting, Stopping or Restarting CELLSRV, MS
+### Starting, Stopping or Restarting CELLSRV, MS
+
+OS: `celld status || service cell status`
+
+Note: `systemctl status celld`
 
 `CellCLI> alter cell startup services cellsrv || ms || rs`
 
@@ -20,6 +24,6 @@ Starting, Stopping or Restarting CELLSRV, MS
 
 `CellCLI> alter cell restart services cellsrv || ms || rs`
 
-Print current status of CELLSRV
+### Print current status of CELLSRV
 
 `CellCLI> list cell attributes cellsrvStatus || msStatus || rsStatus detail`
