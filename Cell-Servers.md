@@ -14,7 +14,7 @@ Users:
 
 Starting, Stopping or Restarting CELLSRV
 
-`bash
+`
 CellCLI> alter cell startup services cellsrv
 CellCLI> alter cell shutdown services cellsrv [FORCE]
 CellCLI> alter cell restart services cellsrv
