@@ -14,12 +14,12 @@ Users:
 
 Starting, Stopping or Restarting CELLSRV, MS
 
-`CellCLI> alter cell startup services cellsrv || ms`
+`CellCLI> alter cell startup services cellsrv || ms || rs`
 
-`CellCLI> alter cell shutdown services cellsrv || ms [FORCE]`
+`CellCLI> alter cell shutdown services cellsrv || ms || rs[FORCE]`
 
-`CellCLI> alter cell restart services cellsrv || ms`
+`CellCLI> alter cell restart services cellsrv || ms || rs`
 
 Print current status of CELLSRV
 
-`CellCLI> list cell attributes cellsrvStatus || msStatus detail`
+`CellCLI> list cell attributes cellsrvStatus || msStatus || rsStatus detail`
